@@ -1,0 +1,897 @@
+defs 169 uses 199 total 207
+
+--fct-active-border-color
+  USE fluent-cart/assets/assets/checkout.css fallback #8D9095
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback #253241
+  USE fluent-cart/assets/assets/single-product.css fallback #253241
+--fct-add-to-cart-btn-bg-color
+  DEF fluent-cart/assets/assets/style3.css = var(--fct-secondary-btn-bg-color, #ffffff)
+  USE fluent-cart/assets/assets/style3.css fallback 
+--fct-add-to-cart-btn-border-color
+  DEF fluent-cart/assets/assets/style3.css = var(--fct-secondary-btn-border-color, #d6dae1)
+  USE fluent-cart/assets/assets/style3.css fallback 
+  USE fluent-cart/assets/assets/style3.css fallback 
+--fct-add-to-cart-btn-hover-bg-color
+  DEF fluent-cart/assets/assets/style3.css = var(--fct-secondary-btn-hover-bg-color, #f5f6f7)
+  USE fluent-cart/assets/assets/style3.css fallback 
+--fct-add-to-cart-btn-text-color
+  DEF fluent-cart/assets/assets/style3.css = var(--fct-secondary-btn-text-color, #2f3448)
+  USE fluent-cart/assets/assets/style3.css fallback 
+  USE fluent-cart/assets/assets/style3.css fallback 
+  USE fluent-cart/assets/assets/style3.css fallback 
+--fct-bg-color
+  USE fluent-cart/assets/addon-assets.js fallback #f5f7fa
+--fct-bg-secondary
+  USE fluent-cart/assets/Start.js fallback #f5f7fa
+--fct-border-color
+  USE fluent-cart/assets/addon-assets.js fallback #ebeef5
+  USE fluent-cart/assets/addon-assets.js fallback #ebeef5
+  USE fluent-cart/assets/addon-assets.js fallback #ebeef5
+  USE fluent-cart/assets/Start.js fallback #e4e7ed
+  USE fluent-cart/assets/assets/cart-drawer.css fallback #D6DAE1
+  USE fluent-cart/assets/assets/checkout.css fallback #D6DAE1
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback #D6DAE1
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback #D6DAE1
+  USE fluent-cart/assets/assets/product-card.css fallback #d6dae1
+  USE fluent-cart/assets/assets/shop-app.css fallback #d6dae1
+--fct-border-gray-divider
+  USE fluent-cart/assets/assets/style.css fallback #EAECF0
+  USE fluent-cart/assets/assets/style.css fallback #EAECF0
+  USE fluent-cart/assets/assets/style.css fallback #EAECF0
+--fct-btn-bg-color
+  USE fluent-cart/assets/assets/cart-drawer.css fallback var(--fct-cart-drawer-primary-bg-color
+  USE fluent-cart/assets/assets/checkout.css fallback var(--fct-checkout-primary-bg-color
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback var(--fct-modal-checkout-primary-bg-color
+  USE fluent-cart/assets/assets/product-card.css fallback #253241
+  USE fluent-cart/assets/assets/shop-app.css fallback var(--fct-shop-primary-bg-color
+  USE fluent-cart/assets/assets/style2.css fallback #253241
+--fct-btn-border-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-btn-border-color, var(--fct-checkout-btn-bg-color))
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-btn-border-color, var(--fct-shop-btn-bg-color))
+  USE fluent-cart/assets/assets/cart-drawer.css fallback var(--fct-cart-drawer-btn-bg-color
+  USE fluent-cart/assets/assets/checkout.css fallback var(--fct-checkout-btn-bg-color
+  USE fluent-cart/assets/assets/shop-app.css fallback var(--fct-shop-btn-bg-color
+--fct-btn-text-color
+  USE fluent-cart/assets/assets/cart-drawer.css fallback #ffffff
+  USE fluent-cart/assets/assets/checkout.css fallback #ffffff
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback #ffffff
+  USE fluent-cart/assets/assets/product-card.css fallback #ffffff
+  USE fluent-cart/assets/assets/shop-app.css fallback #ffffff
+  USE fluent-cart/assets/assets/style2.css fallback #ffffff
+--fct-card-bg
+  DEF fluent-cart/assets/assets/product-card.css = #ffffff
+  USE fluent-cart/assets/assets/product-card.css fallback 
+--fct-card-border-color
+  DEF fluent-cart/assets/assets/product-card.css = var(--fct-border-color, #d6dae1)
+  USE fluent-cart/assets/assets/product-card.css fallback 
+  USE fluent-cart/assets/assets/product-card.css fallback 
+  USE fluent-cart/assets/assets/product-card.css fallback 
+  USE fluent-cart/assets/assets/product-carousel-block-editor.css fallback #d6dae1
+  USE fluent-cart/assets/assets/product-carousel-block-editor.css fallback #d6dae1
+  USE fluent-cart/assets/assets/shop-app-block-editor.css fallback #d6dae1
+--fct-card-btn-bg-color
+  DEF fluent-cart/assets/assets/product-card.css = var(--fct-btn-bg-color, #253241)
+  USE fluent-cart/assets/assets/product-card.css fallback 
+  USE fluent-cart/assets/assets/product-card.css fallback 
+  USE fluent-cart/assets/assets/product-card.css fallback 
+  USE fluent-cart/assets/assets/product-card.css fallback 
+  USE fluent-cart/assets/assets/product-card.css fallback 
+--fct-card-btn-text-color
+  DEF fluent-cart/assets/assets/product-card.css = var(--fct-btn-text-color, #ffffff)
+  USE fluent-cart/assets/assets/product-card.css fallback 
+  USE fluent-cart/assets/assets/product-card.css fallback 
+  USE fluent-cart/assets/assets/product-card.css fallback 
+  USE fluent-cart/assets/assets/product-card.css fallback 
+  USE fluent-cart/assets/assets/product-card.css fallback 
+--fct-card-primary-text-color
+  DEF fluent-cart/assets/assets/product-card.css = var(--fct-primary-text-color, #2F3448)
+  USE fluent-cart/assets/assets/product-card.css fallback 
+  USE fluent-cart/assets/assets/product-card.css fallback 
+  USE fluent-cart/assets/assets/product-card.css fallback 
+  USE fluent-cart/assets/assets/product-card.css fallback 
+  USE fluent-cart/assets/assets/product-carousel-block-editor.css fallback #2F3448
+  USE fluent-cart/assets/assets/product-carousel-block-editor.css fallback #2F3448
+  USE fluent-cart/assets/assets/shop-app-block-editor.css fallback #2F3448
+--fct-card-text-color
+  DEF fluent-cart/assets/assets/product-card.css = var(--fct-secondary-text-color, #565865)
+  USE fluent-cart/assets/assets/product-card.css fallback 
+--fct-carousel-active-color
+  DEF fluent-cart/assets/assets/media-carousel.css = #111827
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-arrow-bg-end
+  DEF fluent-cart/assets/assets/media-carousel.css = #f9fafb
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-arrow-bg-start
+  DEF fluent-cart/assets/assets/media-carousel.css = #ffffff
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-arrow-border
+  DEF fluent-cart/assets/assets/media-carousel.css = #e5e7eb
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-arrow-color
+  DEF fluent-cart/assets/assets/media-carousel.css = #111827
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-arrow-hover-bg-end
+  DEF fluent-cart/assets/assets/media-carousel.css = #1f2937
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-arrow-hover-bg-start
+  DEF fluent-cart/assets/assets/media-carousel.css = #111827
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-arrow-hover-color
+  DEF fluent-cart/assets/assets/media-carousel.css = #ffffff
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-arrow-shadow
+  DEF fluent-cart/assets/assets/media-carousel.css = 0 4px 12px rgba(0, 0, 0, .1), 0 2px 4px rgba(0, 0, 0, .06)
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-arrow-size-lg
+  DEF fluent-cart/assets/assets/media-carousel.css = 46px
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-arrow-size-md
+  DEF fluent-cart/assets/assets/media-carousel.css = 38px
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-arrow-size-sm
+  DEF fluent-cart/assets/assets/media-carousel.css = 30px
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-bg
+  DEF fluent-cart/assets/assets/media-carousel.css = #ffffff
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-bg-gradient-end
+  DEF fluent-cart/assets/assets/media-carousel.css = #ffffff
+--fct-carousel-bg-gradient-start
+  DEF fluent-cart/assets/assets/media-carousel.css = #f9fafb
+--fct-carousel-border
+  DEF fluent-cart/assets/assets/media-carousel.css = #e5e7eb
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-border-emphasis
+  DEF fluent-cart/assets/assets/media-carousel.css = #d1d5db
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-border-radius
+  DEF fluent-cart/assets/assets/media-carousel.css = 12px
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-border-radius-sm
+  DEF fluent-cart/assets/assets/media-carousel.css = 6px
+--fct-carousel-border-subtle
+  DEF fluent-cart/assets/assets/media-carousel.css = #f3f4f6
+--fct-carousel-dot-active
+  DEF fluent-cart/assets/assets/media-carousel.css = #111827
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-dot-gap
+  DEF fluent-cart/assets/assets/media-carousel.css = 8px
+  DEF fluent-cart/assets/assets/media-carousel.css = 6px
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-dot-hover
+  DEF fluent-cart/assets/assets/media-carousel.css = #9ca3af
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-dot-inactive
+  DEF fluent-cart/assets/assets/media-carousel.css = #d1d5db
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-dot-size
+  DEF fluent-cart/assets/assets/media-carousel.css = 10px
+  DEF fluent-cart/assets/assets/media-carousel.css = 8px
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-hover-border
+  DEF fluent-cart/assets/assets/media-carousel.css = #111827
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-hover-lift
+  DEF fluent-cart/assets/assets/media-carousel.css = -2px
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-hover-scale
+  DEF fluent-cart/assets/assets/media-carousel.css = 1.05
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-overlay-gradient
+  DEF fluent-cart/assets/assets/media-carousel.css = linear-gradient(180deg, transparent 0%, transparent 50%, rgba(0, 0, 0, .1) 100%)
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-pagination-bg
+  DEF fluent-cart/assets/assets/media-carousel.css = rgba(255, 255, 255, .95)
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-pagination-border
+  DEF fluent-cart/assets/assets/media-carousel.css = rgba(229, 231, 235, .5)
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-primary
+  DEF fluent-cart/assets/assets/media-carousel.css = #111827
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-primary-light
+  DEF fluent-cart/assets/assets/media-carousel.css = #1f2937
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-secondary
+  DEF fluent-cart/assets/assets/media-carousel.css = #374151
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-shadow-lg
+  DEF fluent-cart/assets/assets/media-carousel.css = 0 8px 20px rgba(0, 0, 0, .15), 0 4px 8px rgba(0, 0, 0, .08)
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-shadow-md
+  DEF fluent-cart/assets/assets/media-carousel.css = 0 4px 12px rgba(0, 0, 0, .08), 0 2px 4px rgba(0, 0, 0, .04)
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-shadow-sm
+  DEF fluent-cart/assets/assets/media-carousel.css = 0 1px 3px rgba(0, 0, 0, .05)
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-transition-duration
+  DEF fluent-cart/assets/assets/media-carousel.css = .3s
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-carousel-transition-timing
+  DEF fluent-cart/assets/assets/media-carousel.css = cubic-bezier(.4, 0, .2, 1)
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+  USE fluent-cart/assets/assets/media-carousel.css fallback 
+--fct-cart-drawer-badge-bg-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = #000
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-badge-text-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = #ffffff
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-bg
+  DEF fluent-cart/assets/assets/cart-drawer.css = #ffffff
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-border-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = var(--fct-border-color, #D6DAE1)
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-btn-bg-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = var(--fct-btn-bg-color, var(--fct-cart-drawer-primary-bg-color))
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-btn-border-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = var(--fct-btn-border-color, var(--fct-cart-drawer-btn-bg-color))
+--fct-cart-drawer-btn-text-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = var(--fct-btn-text-color, #ffffff)
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-close-btn-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = #253241
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-footer-action-bg-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = #ffffff
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-open-btn-bg-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = #ffffff
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-primary-bg-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = var(--fct-primary-bg-color, #253241)
+--fct-cart-drawer-primary-text-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = var(--fct-primary-text-color, #2F3448)
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-quantity-bg-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = #ffffff
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-quantity-border-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = var(--fct-cart-drawer-border-color)
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-quantity-btn-bg
+  DEF fluent-cart/assets/assets/cart-drawer.css = #FAFAFA
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-quantity-btn-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = var(--fct-cart-drawer-secondary-text-color)
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-quantity-btn-hover-bg
+  DEF fluent-cart/assets/assets/cart-drawer.css = #F5F6F7
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-quantity-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = var(--fct-cart-drawer-primary-text-color)
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-drawer-secondary-text-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = var(--fct-secondary-text-color, #565865)
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-item-delete-btn-bg-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = #ffffff
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-item-delete-btn-border-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = var(--fct-cart-drawer-border-color)
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-item-delete-btn-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = var(--fct-cart-drawer-primary-text-color)
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-cart-item-delete-btn-hover-bg-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = #F5F6F7
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-checkout-active-border-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-active-border-color, #8D9095)
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-address-active-border-color
+  DEF fluent-cart/assets/assets/checkout.css = #151d26
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-address-modal-bg
+  DEF fluent-cart/assets/assets/checkout.css = #ffffff
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-address-wrapper-bg
+  DEF fluent-cart/assets/assets/checkout.css = #ffffff
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-border-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-border-color, #D6DAE1)
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-btn-bg-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-btn-bg-color, var(--fct-checkout-primary-bg-color))
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-btn-text-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-btn-text-color, #ffffff)
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-checkbox-bg
+  DEF fluent-cart/assets/assets/checkout.css = #ffffff
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-input-bg-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-input-bg-color, #ffffff)
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-input-border-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-checkout-border-color)
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/style7.css fallback 
+  USE fluent-cart/assets/assets/style7.css fallback 
+  USE fluent-cart/assets/assets/style7.css fallback 
+--fct-checkout-input-disabled-bg-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-input-disabled-bg-color, #F5F6F7)
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-input-placeholder-text-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-input-placeholder-text-color, #ADB5C2)
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-input-text-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-input-text-color, #2F3448)
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-payment-method-bg-color
+  DEF fluent-cart/assets/assets/checkout.css = #ffffff
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-primary-bg-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-primary-bg-color, #253241)
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-primary-text-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-primary-text-color, #2F3448)
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-radio-active-bg-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-checkout-primary-bg-color)
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-radio-active-border-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-checkout-primary-bg-color)
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-radio-bg-color
+  DEF fluent-cart/assets/assets/checkout.css = #ffffff
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-radio-border-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-checkout-border-color)
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-radio-dot-bg-color
+  DEF fluent-cart/assets/assets/checkout.css = #ffffff
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-secondary-bg-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-secondary-bg-color, #F5F6F7)
+--fct-checkout-secondary-text-color
+  DEF fluent-cart/assets/assets/checkout.css = var(--fct-secondary-text-color, #565865)
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-shipping-methods-bg
+  DEF fluent-cart/assets/assets/checkout.css = #ffffff
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-checkout-summary-bg-color
+  DEF fluent-cart/assets/assets/checkout.css = #ffffff
+  USE fluent-cart/assets/assets/checkout.css fallback 
+--fct-country-input-width
+  USE fluent-cart/assets/assets/style.css fallback 100%
+--fct-customer-dashboard-border-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = var(--fct-border-color, #D6DAE1)
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+--fct-customer-dashboard-btn-bg-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = var(--fct-customer-dashboard-primary-text-color)
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+--fct-customer-dashboard-btn-border-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = var(--fct-customer-dashboard-btn-bg-color)
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+--fct-customer-dashboard-btn-text-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = #fff
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+--fct-customer-dashboard-card-bg
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+--fct-customer-dashboard-card-border-color
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+--fct-customer-dashboard-card-heading-color
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+--fct-customer-dashboard-divider-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = var(--fct-divider-color, #D6DAE1)
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+--fct-customer-dashboard-logout-btn-bg-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = #FCEBE6
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+--fct-customer-dashboard-logout-btn-hover-bg-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = #F8D6CE
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+--fct-customer-dashboard-logout-btn-text-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = #F04438
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+--fct-customer-dashboard-nav-active-bar-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = #253241
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+--fct-customer-dashboard-nav-active-bg-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = #F5F6F7
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+--fct-customer-dashboard-nav-active-text-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = #253241
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+--fct-customer-dashboard-nav-text-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = #565865
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+--fct-customer-dashboard-paginator-items-active-bg
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+--fct-customer-dashboard-paginator-items-active-border
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+--fct-customer-dashboard-paginator-items-active-color
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+--fct-customer-dashboard-paginator-text-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = var(--fct-customer-dashboard-text-color)
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+--fct-customer-dashboard-primary-text-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = var(--fct-primary-text-color, #253241)
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+--fct-customer-dashboard-secondary-text-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = var(--fct-secondary-text-color, #565865)
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback 
+--fct-customer-dashboard-sub-title-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = var(--fct-customer-dashboard-secondary-text-color)
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+--fct-customer-dashboard-text-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = var(--fct-customer-dashboard-secondary-text-color)
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+--fct-customer-dashboard-title-color
+  DEF fluent-cart/assets/assets/customer-profile-global.css = var(--fct-customer-dashboard-primary-text-color)
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+  USE fluent-cart/assets/assets/customer-profile.css fallback 
+--fct-direct-btn-bg-color
+  DEF fluent-cart/assets/assets/style2.css = var(--fct-btn-bg-color, #253241)
+  USE fluent-cart/assets/assets/style2.css fallback 
+  USE fluent-cart/assets/assets/style2.css fallback #253241
+--fct-direct-btn-text-color
+  DEF fluent-cart/assets/assets/style2.css = var(--fct-btn-text-color, #ffffff)
+  USE fluent-cart/assets/assets/style2.css fallback 
+--fct-divider-color
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback #EAECF0
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback #D6DAE1
+  USE fluent-cart/assets/assets/shop-app.css fallback #EAECF0
+--fct-heading-color
+  DEF fluent-cart/assets/assets/product-card.css = var(--fct-primary-text-color, #2F3448)
+  USE fluent-cart/assets/assets/product-card.css fallback 
+--fct-input-bg-color
+  USE fluent-cart/assets/assets/checkout.css fallback #ffffff
+  USE fluent-cart/assets/assets/style7.css fallback #ffffff
+--fct-input-disabled-bg
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback #F5F6F7
+--fct-input-disabled-bg-color
+  USE fluent-cart/assets/assets/checkout.css fallback #F5F6F7
+--fct-input-placeholder-text-color
+  USE fluent-cart/assets/assets/checkout.css fallback #ADB5C2
+--fct-input-text-color
+  USE fluent-cart/assets/assets/checkout.css fallback #2F3448
+  USE fluent-cart/assets/assets/style7.css fallback #2F3448
+--fct-modal-checkout-active-border-color
+  DEF fluent-cart/assets/assets/checkout-iframe.css = var(--fct-active-border-color, #253241)
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+--fct-modal-checkout-active-text-color
+  DEF fluent-cart/assets/assets/checkout-iframe.css = var(--fct-primary-active-text-color, #017EF3)
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+--fct-modal-checkout-border-color
+  DEF fluent-cart/assets/assets/checkout-iframe.css = var(--fct-border-color, #D6DAE1)
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+--fct-modal-checkout-border-radius
+  DEF fluent-cart/assets/assets/checkout-iframe.css = 6px
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+--fct-modal-checkout-btn-bg-color
+  DEF fluent-cart/assets/assets/checkout-iframe.css = var(--fct-btn-bg-color, var(--fct-modal-checkout-primary-bg-color))
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+--fct-modal-checkout-btn-text-color
+  DEF fluent-cart/assets/assets/checkout-iframe.css = var(--fct-btn-text-color, #ffffff)
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+--fct-modal-checkout-divider-color
+  DEF fluent-cart/assets/assets/checkout-iframe.css = var(--fct-divider-color, #EAECF0)
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+--fct-modal-checkout-input-disabled-bg
+  DEF fluent-cart/assets/assets/checkout-iframe.css = var(--fct-input-disabled-bg, #F5F6F7)
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+--fct-modal-checkout-primary-bg-color
+  DEF fluent-cart/assets/assets/checkout-iframe.css = var(--fct-primary-bg-color, #253241)
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+--fct-modal-checkout-primary-text-color
+  DEF fluent-cart/assets/assets/checkout-iframe.css = var(--fct-primary-text-color, #2F3448)
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+--fct-modal-checkout-secondary-active-border-color
+  DEF fluent-cart/assets/assets/checkout-iframe.css = var(--fct-secondary-active-border-color, #017EF3)
+--fct-modal-checkout-secondary-text-color
+  DEF fluent-cart/assets/assets/checkout-iframe.css = var(--fct-secondary-text-color, #565865)
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback 
+--fct-primary-500
+  USE fluent-cart/assets/assets/style.css fallback #7f56d9
+  USE fluent-cart/assets/assets/style.css fallback #7f56d9
+--fct-primary-active-text-color
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback #017EF3
+--fct-primary-bg-color
+  USE fluent-cart/assets/assets/cart-drawer.css fallback #253241
+  USE fluent-cart/assets/assets/checkout.css fallback #253241
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback #253241
+  USE fluent-cart/assets/assets/shop-app.css fallback #253241
+--fct-primary-text-color
+  USE fluent-cart/assets/assets/cart-drawer.css fallback #2F3448
+  USE fluent-cart/assets/assets/checkout.css fallback #2F3448
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback #2F3448
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback #253241
+  USE fluent-cart/assets/assets/product-card.css fallback #2F3448
+  USE fluent-cart/assets/assets/product-card.css fallback #2F3448
+  USE fluent-cart/assets/assets/shop-app.css fallback #2F3448
+  USE fluent-cart/assets/assets/single-product.css fallback #2F3448
+--fct-related-product-columns
+  DEF fluent-cart/app/Hooks/Handlers/BlockEditors/RelatedProduct/InnerBlocks/InnerBlocks.php = ' . $columns . '">'
+  DEF fluent-cart/assets/assets/related-product-block-editor.css = 3
+  DEF fluent-cart/assets/assets/similar-product.css = 4
+  DEF fluent-cart/assets/assets/similar-product.css = 3 !important
+  DEF fluent-cart/assets/assets/similar-product.css = 2 !important
+  DEF fluent-cart/assets/assets/similar-product.css = 1 !important
+  USE fluent-cart/assets/assets/related-product-block-editor.css fallback 
+  USE fluent-cart/assets/assets/similar-product.css fallback 
+--fct-secondary-active-border-color
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback #017EF3
+--fct-secondary-bg-color
+  USE fluent-cart/assets/assets/checkout.css fallback #F5F6F7
+  USE fluent-cart/assets/assets/shop-app.css fallback #EAECF0
+--fct-secondary-btn-bg-color
+  USE fluent-cart/assets/assets/style3.css fallback #ffffff
+--fct-secondary-btn-border-color
+  USE fluent-cart/assets/assets/style3.css fallback #d6dae1
+--fct-secondary-btn-hover-bg-color
+  USE fluent-cart/assets/assets/style3.css fallback #f5f6f7
+--fct-secondary-btn-text-color
+  USE fluent-cart/assets/assets/style3.css fallback #2f3448
+--fct-secondary-text-color
+  USE fluent-cart/assets/assets/cart-drawer.css fallback #565865
+  USE fluent-cart/assets/assets/checkout.css fallback #565865
+  USE fluent-cart/assets/assets/checkout.css fallback 
+  USE fluent-cart/assets/assets/checkout-iframe.css fallback #565865
+  USE fluent-cart/assets/assets/customer-profile-global.css fallback #565865
+  USE fluent-cart/assets/assets/product-card.css fallback #565865
+  USE fluent-cart/assets/assets/shop-app.css fallback #565865
+  USE fluent-cart/assets/assets/single-product.css fallback #565865
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/style7.css fallback 
+--fct-select-dropdown-bg
+  DEF fluent-cart/assets/assets/checkout.css = #ffffff
+  USE fluent-cart/assets/assets/style7.css fallback 
+--fct-select-input-bg
+  DEF fluent-cart/assets/assets/style7.css = var(--fct-input-bg-color, #ffffff)
+  USE fluent-cart/assets/assets/style7.css fallback 
+--fct-select-input-text-color
+  DEF fluent-cart/assets/assets/style7.css = var(--fct-input-text-color, #2F3448)
+  USE fluent-cart/assets/assets/style7.css fallback 
+--fct-select-option-hover-bg
+  DEF fluent-cart/assets/assets/checkout.css = #f6f6f6
+  USE fluent-cart/assets/assets/style7.css fallback 
+--fct-shop-border-color
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-border-color, #d6dae1)
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-btn-bg-color
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-btn-bg-color, var(--fct-shop-primary-bg-color))
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-btn-text-color
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-btn-text-color, #ffffff)
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-checkmark-active-bg
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-shop-primary-bg-color)
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-checkmark-active-border-color
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-shop-checkmark-active-bg)
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-checkmark-bg
+  DEF fluent-cart/assets/assets/shop-app.css = #fff
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-checkmark-border-color
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-shop-border-color)
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-checkmark-check-border-color
+  DEF fluent-cart/assets/assets/shop-app.css = #fff
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-divider-color
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-divider-color, #EAECF0)
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-input-bg
+  DEF fluent-cart/assets/assets/shop-app.css = #ffffff
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-input-border
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-shop-border-color)
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-paginator-bg
+  DEF fluent-cart/assets/assets/shop-app.css = #fff
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-paginator-border-color
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-shop-border-color)
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-paginator-items-active-bg
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-shop-primary-bg-color)
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-paginator-items-active-color
+  DEF fluent-cart/assets/assets/shop-app.css = #fff
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-paginator-items-color
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-shop-secondary-text-color)
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-paginator-items-hover-bg
+  DEF fluent-cart/assets/assets/shop-app.css = #F5F6F7
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-primary-bg-color
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-primary-bg-color, #253241)
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-primary-text-color
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-primary-text-color, #2F3448)
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-secondary-bg-color
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-secondary-bg-color, #EAECF0)
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-secondary-text-color
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-secondary-text-color, #565865)
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-view-switcher-active-bg
+  DEF fluent-cart/assets/assets/shop-app.css = #F5F6F7
+  USE fluent-cart/assets/assets/shop-app-block-editor.css fallback 
+  USE fluent-cart/assets/assets/shop-app-block-editor.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-shop-view-switcher-color
+  DEF fluent-cart/assets/assets/shop-app.css = var(--fct-shop-secondary-text-color)
+  USE fluent-cart/assets/assets/shop-app-block-editor.css fallback 
+  USE fluent-cart/assets/assets/shop-app-block-editor.css fallback 
+  USE fluent-cart/assets/assets/shop-app.css fallback 
+--fct-single-product-active-border-color
+  DEF fluent-cart/assets/assets/single-product.css = var(--fct-active-border-color, #253241)
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+--fct-single-product-border-color
+  DEF fluent-cart/assets/assets/single-product.css = var(--fct-border-color, #D6DAE1)
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback #e5e7eb
+  USE fluent-cart/assets/assets/single-product.css fallback 
+--fct-single-product-primary-text-color
+  DEF fluent-cart/assets/assets/single-product.css = var(--fct-primary-text-color, #2F3448)
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+--fct-single-product-qty-bg
+  DEF fluent-cart/assets/assets/single-product.css = #eaecf0
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+--fct-single-product-qty-text-color
+  DEF fluent-cart/assets/assets/single-product.css = #2F3448
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+--fct-single-product-secondary-text-color
+  DEF fluent-cart/assets/assets/single-product.css = var(--fct-secondary-text-color, #565865)
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+  USE fluent-cart/assets/assets/single-product.css fallback 
+--fct-slide-gap
+  USE fluent-cart/assets/assets/media-carousel-block-editor.css fallback 12px
+  USE fluent-cart/assets/assets/media-carousel-block-editor.css fallback 12px
+  USE fluent-cart/assets/assets/media-carousel-block-editor.css fallback 12px
+--fct-slides-per-view
+  USE fluent-cart/assets/assets/media-carousel-block-editor.css fallback 1
+  USE fluent-cart/assets/assets/media-carousel-block-editor.css fallback 1
+  USE fluent-cart/assets/assets/media-carousel-block-editor.css fallback 1
+  USE fluent-cart/assets/assets/media-carousel-block-editor.css fallback 1
+  USE fluent-cart/assets/assets/media-carousel-block-editor.css fallback 1
+  USE fluent-cart/assets/assets/media-carousel-block-editor.css fallback 1
+  USE fluent-cart/assets/assets/product-carousel-block-editor.css fallback 1
+  USE fluent-cart/assets/assets/product-carousel-block-editor.css fallback 3
+  USE fluent-cart/assets/assets/product-carousel-block-editor.css fallback 3
+  USE fluent-cart/assets/assets/product-carousel-block-editor.css fallback 3
+--fct-slides-to-show
+  USE fluent-cart/assets/assets/media-carousel-block-editor.css fallback 
+  USE fluent-cart/assets/assets/media-carousel-block-editor.css fallback 
+--fct-text-primary
+  USE fluent-cart/assets/assets/app.css fallback #0E121B
+--fct-text-secondary
+  USE fluent-cart/assets/assets/app.css fallback #525866
+--fct-text-system-dark
+  USE fluent-cart/assets/assets/style.css fallback #101828
+  USE fluent-cart/assets/assets/style.css fallback #101828
+  USE fluent-cart/assets/assets/style.css fallback #101828
+--fct-text-system-mid
+  USE fluent-cart/assets/assets/style.css fallback #667085
+--fct-view-cart-btn-bg-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = #ffffff
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-view-cart-drawer-btn-border-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = var(--fct-cart-drawer-border-color)
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-view-cart-drawer-btn-color
+  DEF fluent-cart/assets/assets/cart-drawer.css = var(--fct-cart-drawer-primary-text-color)
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
+--fct-view-cart-drawer-btn-hover-bg
+  DEF fluent-cart/assets/assets/cart-drawer.css = #F9FAFB
+  USE fluent-cart/assets/assets/cart-drawer.css fallback 
